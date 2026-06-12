@@ -1,8 +1,6 @@
 # Hi, I'm Xuan-tmp
 
----
-
-## 🚀 About Me
+## About Me!
 
 I'm a student interested in competitive programming and algorithms. And I love mathematics!!!
 
